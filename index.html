@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DS Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <h2>Data Structures</h2>
+
+    <button onclick="showDS('Stack')">Stack</button>
+    <button onclick="showDS('Queue')">Queue</button>
+
+</div>
+
+<div class="content">
+
+    <h1 id="title">Stack</h1>
+
+    <div class="operations">
+
+        <div class="panel" id="operationPanel">
+
+            <h3>Stack Operations</h3>
+
+            <br>
+
+            <input type="text" id="value" placeholder="Enter value">
+
+            <br><br>
+
+            <button onclick="push()">Push</button>
+            <button onclick="pop()">Pop</button>
+            <button onclick="peek()">Peek</button>
+
+        </div>
+
+        <div class="panel">
+
+            <h3>Visualization</h3>
+
+            <div id="visual" class="visual stack-view"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
